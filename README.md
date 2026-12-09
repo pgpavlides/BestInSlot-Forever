@@ -1,3 +1,5 @@
+> **Moved.** This addon is now **Broccoli BIS**: https://github.com/pgpavlides/BroccoliBIS. This repo is archived.
+
 <p align="center">
   <img src=".github/bestinslot-logo.png" alt="Best in Slot" width="170">
 </p>
